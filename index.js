@@ -1,1 +1,1 @@
-const {} = require("");
+const { sum } = require("./");
